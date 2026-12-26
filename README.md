@@ -6,9 +6,9 @@
 
 ## ⬇️ تحميل اللعبة
 
-**الإصدار:** 1.5 • **الحجم:** 21.25MB • **النظام:** Android 7.0 وأحدث
+**الإصدار:** 1.6 • **الحجم:** 21.25MB • **النظام:** Android 7.0 وأحدث
 
-[⬇️ تحميل HollowMask-v1.5.apk](https://github.com/abudggyt/HollowMask/releases/download/v1.5/HollowMask-v1.5.apk)
+[⬇️ تحميل HollowMask-v1.6.apk](https://github.com/abudggyt/HollowMask/releases/download/v1.6/HollowMask-v1.6.apk)
 
 ## عن اللعبة
 
