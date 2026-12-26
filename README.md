@@ -1,42 +1,42 @@
 # HollowMask
 
-![وجه الدمية](images/face.jpg)
+![The doll's face](images/face.jpg)
 
-لعبة رعب ثلاثية الأبعاد على أندرويد — مناوبة ليلية في محل للدمى والأقنعة. خمس دمى معروضة في المحل، وليلة طويلة... وعيون تراقبك حتى وأنت وحدك.
+A 3D horror game for Android — a night shift in a shop of dolls and masks. Five display dolls stand in the store, one long night ahead of you... and eyes watching you even when you are alone.
 
-## ⬇️ تحميل اللعبة
+## ⬇️ Download the game
 
-**الإصدار:** 2.3 • **الحجم:** 21.53MB • **النظام:** Android 7.0 وأحدث
+**Version:** 2.3 • **Size:** 21.53MB • **System:** Android 7.0 and newer
 
-[⬇️ تحميل HollowMask-v2.3.apk](https://github.com/abudggyt/HollowMask/releases/download/v2.3/HollowMask-v2.3.apk)
+[⬇️ Download HollowMask-v2.3.apk](https://github.com/abudggyt/HollowMask/releases/download/v2.3/HollowMask-v2.3.apk)
 
-## عن اللعبة
+## About the game
 
-تبدأ المناوبة منتصف الليل. المحل هادئ، والدمى واقفة في أماكنها... على الأقل هذا ما تظنه. كل ساعة تمرّ عليك جولة تفقد كاملة: مرّ على الدمى الخمس، تأكد أن كل شيء في مكانه، وراقب المحل عبر الكاميرات. وإذا حسيت بحركة من زاوية عينك... لا تتجاهلها.
+Your shift starts at midnight. The shop is quiet, and the dolls are standing in their places... or so you think. Every hour brings a full inspection round: walk past all five dolls, make sure everything is where it belongs, and watch the shop through the security cameras. And if you feel movement out of the corner of your eye... do not ignore it.
 
-## المميزات
+## Features
 
-- عالم ثلاثي الأبعاد كامل داخل المحل بأقسامه وغرفه
-- جولات تفقد دورية للدمى على مدار الليلة
-- كاميرات مراقبة لمتابعة المحل لحظة بلحظة
-- مصباح يدوي يشقّ طريقه في الظلام
-- أجواء صوتية ومؤثرات تبني الرعب خطوة بخطوة
-- أداء سلس على أجهزة أندرويد
+- A complete 3D store world with its sections and rooms
+- Periodic doll inspection rounds throughout the night
+- Security cameras to watch the shop moment by moment
+- A flashlight that cuts its way through the dark
+- Atmospheric sound and effects that build the horror step by step
+- Smooth performance on Android devices
 
-## لقطات من inside اللعبة
+## Screenshots from inside the game
 
 | | |
 |---|---|
-| ![دمية العرض](images/inspect.jpg) | ![على السجادة الحمراء](images/carpet.jpg) |
-| ![بين الفساتين](images/gowns.jpg) | ![في الممر](images/hall.jpg) |
-| ![بين الستائر](images/curtain.jpg) | ![عن قرب](images/face.jpg) |
+| ![Display doll](images/inspect.jpg) | ![On the red carpet](images/carpet.jpg) |
+| ![Among the gowns](images/gowns.jpg) | ![In the hallway](images/hall.jpg) |
+| ![Between the curtains](images/curtain.jpg) | ![Up close](images/face.jpg) |
 
-## التريلر
+## Trailer
 
-[شاهد التريلر الرسمي على إنستغرام](https://www.instagram.com/reel/DhTcycCT5ZG/?hvrq=Nm15cXVhc3I3dHlu)
+[Watch the official trailer on Instagram](https://www.instagram.com/reel/DhTcycCT5ZG/?hvrq=Nm15cXVhc3I3dHlu)
 
-## متطلبات التشغيل
+## Requirements
 
-- أندرويد 7.0 أو أحدث
-- مساحة خالية تقريبًا 25MB
-- سماعات لأفضل تجربة 🎧
+- Android 7.0 or newer
+- About 25MB of free space
+- Headphones for the best experience 🎧
