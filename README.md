@@ -6,9 +6,9 @@ A 3D horror game for Android — a night shift in a shop of dolls and masks. Fiv
 
 ## ⬇️ Download the game
 
-**Version:** 2.3 • **Size:** 21.53MB • **System:** Android 7.0 and newer
+**Version:** 2.4 • **Size:** 25.78MB • **System:** Android 7.0 and newer
 
-[⬇️ Download HollowMask-v2.3.apk](https://github.com/abudggyt/HollowMask/releases/download/v2.3/HollowMask-v2.3.apk)
+[⬇️ Download HollowMask-v2.4.apk](https://github.com/abudggyt/HollowMask/releases/download/v2.4/HollowMask-v2.4.apk)
 
 ## About the game
 
@@ -21,6 +21,7 @@ Your shift starts at midnight. The shop is quiet, and the dolls are standing in 
 - Security cameras to watch the shop moment by moment
 - A flashlight that cuts its way through the dark
 - Atmospheric sound and effects that build the horror step by step
+- **New in 2.4:** dedicated textures for the v2/v2.3 additions — the reverse doll's inverted cracked face, the shadow figure, the camera-feed face, darker Night Two and Nightmare shop surfaces, sanity smoke and a photo-mode film frame
 - Smooth performance on Android devices
 
 ## Screenshots from inside the game
@@ -38,5 +39,5 @@ Your shift starts at midnight. The shop is quiet, and the dolls are standing in 
 ## Requirements
 
 - Android 7.0 or newer
-- About 25MB of free space
+- About 30MB of free space
 - Headphones for the best experience 🎧
